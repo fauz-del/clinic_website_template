@@ -322,8 +322,9 @@ html { scroll-behavior: smooth; }
 }
 
 
-/* Full-page screenshot mode */
+/* Full-page screenshot mode 
 html.screenshot-mode .reveal {
+
   opacity: 1 !important;
   transform: none !important;
   transition: none !important;

@@ -1,9 +1,3 @@
-const params = new URLSearchParams(window.location.search);
-const isScreenshot = params.get("screenshot") === "true";
-
-if (isScreenshot) {
-  document.documentElement.classList.add("screenshot-mode");
-}
 
 document.documentElement.style.setProperty("--color", clinicData.color);
 document.documentElement.style.setProperty("--accent", clinicData.colorAccent);
