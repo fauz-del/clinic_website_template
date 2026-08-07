@@ -105,6 +105,7 @@ window.addEventListener('scroll', () => {
 });
 
 // Scroll-reveal for sections
+/*
 document.querySelectorAll('section').forEach(sec => sec.classList.add('reveal'));
 
 const revealObserver = new IntersectionObserver((entries) => {
@@ -117,7 +118,7 @@ const revealObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.15 });
 
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
+*/
 // FAQ accordion
 document.getElementById('faqList').innerHTML = clinicData.faqs.map((f, i) => `
   <div class="faq-item" data-index="${i}">

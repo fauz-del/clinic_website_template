@@ -230,10 +230,13 @@ html { scroll-behavior: smooth; }
 
 .site-header { transition: box-shadow .3s ease; }
 .site-header.scrolled { box-shadow: 0 4px 20px rgba(22,56,50,0.08); }
-
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+/*
+.reveal { 
+  opacity: 0; 
+  transform: translateY(24px); 
+  transition: opacity .7s ease, transform .7s ease; }
 .reveal.in-view { opacity: 1; transform: translateY(0); }
-
+*/
 .service-card, .doctor-card, .review-card {
   transition: transform .25s ease, box-shadow .25s ease;
 }
@@ -321,17 +324,3 @@ html { scroll-behavior: smooth; }
   body { padding-bottom: 64px; }
 }
 
-
-/* Full-page screenshot mode 
-html.screenshot-mode .reveal {
-
-  opacity: 1 !important;
-  transform: none !important;
-  transition: none !important;
-}
-
-html.screenshot-mode *,
-html.screenshot-mode *::before,
-html.screenshot-mode *::after {
-  animation: none !important;
-}
