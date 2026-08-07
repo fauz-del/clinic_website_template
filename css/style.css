@@ -320,3 +320,17 @@ html { scroll-behavior: smooth; }
   .sticky-cta { display: flex; }
   body { padding-bottom: 64px; }
 }
+
+
+/* Full-page screenshot mode */
+html.screenshot-mode .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+html.screenshot-mode *,
+html.screenshot-mode *::before,
+html.screenshot-mode *::after {
+  animation: none !important;
+}
